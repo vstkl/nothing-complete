@@ -1,0 +1,9 @@
+[submodule "nothing_archive"]
+	path = nothing_archive
+	url = https://github.com/spike0en/nothing_archive
+[submodule "payload-dumper-go"]
+	path = payload-dumper-go
+	url = https://github.com/ssut/payload-dumper-go
+[submodule "nothing_flasher"]
+	path = nothing_flasher
+	url = https://github.com/spike0en/nothing_flasher
